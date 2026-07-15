@@ -1,0 +1,396 @@
+@import url(./root.css);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-1);
+    list-style: none;
+}
+
+header .container{
+    padding: 15px 4rem ;
+    background-color: var(--primary);
+}
+header .container .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .container .navbar .menu-v,
+header .container .navbar .menu-v img{
+    display: none;
+}
+header .container .navbar h1{
+    color: var(--text-menu);
+    font-weight: 700;
+}
+header .container .navbar .nav-menu ul{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+header .container .navbar .nav-menu ul li a{
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--text-menu);
+    transition: border .5s ease-in-out;
+}
+header .container .navbar .nav-menu ul li a:hover{
+    color: var(--secundary);
+    border-bottom: 4px solid var(--secundary);
+    padding-bottom: 5px;
+}
+header .container .navbar .nav-menu ul li:last-child a{
+    background-color: var(--secundary);
+    color: var(--text-menu);
+    border-radius: 2px;
+    padding: .5rem 1rem;
+    border: 1px solid var(--secundary);
+    transition: all .4s ease-in-out;
+}
+header .container .navbar .nav-menu ul li:last-child a:hover{
+    background-color: var(--secundary);
+    border: 5px solid var(--secundary2); 
+}
+/*slider*/
+.slider{
+    background-image: url(../img/c1.png);
+    height: 85vh;
+    background-position: center;
+    background-size: cover;
+    position: relative; 
+}
+.slider h1{
+   position: absolute;
+   top: 160px;
+   left: 200px;
+   color: var(--text-menu);
+   font-size: 38pt;
+   word-spacing: 20px;
+}
+.slider p{
+    position: absolute;
+    top: 290px;
+    left: 200px;
+    color: var(--data);
+    font-size: 15pt;
+ }
+
+ /*Main*/
+
+main .Quem-somos{
+    padding: 4rem 2rem;
+}
+main .Quem-somos .sobre{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+main .Quem-somos .sobre .text-sobre{
+    width: 40vw;
+    text-align: justify;
+}
+main .Quem-somos .sobre .text-sobre h2{
+    margin-bottom: 10px;
+    color: var(--secundary); 
+    font-size: 24pt;
+}
+main .Quem-somos .sobre .text-sobre p{
+    margin-bottom: 10px; 
+}
+main .Quem-somos .sobre .ilustra{
+    width: 40vw;
+    height: 50vh;
+    background-color: var(--text-primary);
+}
+
+/*Nosso qualidade*/
+
+.nossa-qualidade{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 3rem 2rem;
+
+    background-color: var(--nossa);
+    color: var(--text-menu);
+}
+.nossa-qualidade .nossa{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.nossa-qualidade .nossa h1{
+    font-size: 28pt;   
+}
+.nossa-qualidade .nossa p{
+    align-items: center;
+    margin-bottom: 2rem;
+    
+}
+.nossa-qualidade .cards{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nossa-qualidade .cards .card{
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    background: linear-gradient(-45deg, var(--primary),var(--secundary));
+    box-shadow: var(--shadow) ;
+    transition: all .3s ease-in-out;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;  
+    flex-direction: column;
+    gap: 10px;
+
+}
+.nossa-qualidade .cards .card .titulo{
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+.nossa-qualidade .cards .card .texto{
+    width: 25vw;
+    line-height: 25px;
+    font-size: 12pt;
+}
+
+/*Servicos*/
+.servico{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 2rem;
+    gap: 20px;
+} 
+.servico .conteudo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 2.5rem;
+}
+.servico .conteudo h1{
+    color: var(--secundary);
+    font-size: 32pt;
+}
+.servico .serv{
+    display: flex;
+    align-items: center;
+    gap: 40px 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.servico .serv .card{
+    display: flex;
+
+    flex-direction: column;
+    gap: 20px;
+   
+}
+.servico .serv .card .icon img{
+    width: 400px;
+    border-radius: 20px;
+}
+.servico .serv .card .etiqueta{
+    color: var(--text-menu);
+    width: 70px;
+    cursor: pointer;
+    background-color: var(--secundary);
+    border-radius: 2px;
+    padding: 5px 10px;
+    border: none;
+}
+.servico .serv .card .titulo h2{
+    font-size: 18pt;
+}
+.servico .serv .card .texto p{
+    line-height: 23px;
+    width: 30vw;
+}
+.servico .serv .card .data p{
+    color: var(--data);
+    cursor: pointer;
+    float: right;
+}
+.servico .serv .card .data p:hover{
+    color: var(--laranja);
+}
+
+/*Equipe*/
+.equipe{
+    background-color: var(--primary);
+    color: var(--text-menu);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 1rem .5rem;
+    flex-direction: column;
+}
+.equipe .equ{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;  
+}
+.equipe .equ h1{
+    font-size: 32pt;
+}
+.equipe .equip{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+.equipe .equip .card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 5px ;
+    text-align: center;
+}
+.equipe .equip .card .foto img{
+    width: 200px;
+    border-radius: 20px;
+}
+.equipe .equip .card .nome h1{
+   font-size: 14pt;
+   font-weight: bolder;
+}
+.equipe .equip .card .funcao p{
+    text-align: center;
+    width: 20vw;
+}
+
+/*Fale connosco*/
+.fale-connosco {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 2rem 2rem 2rem;
+    gap: 20px;
+
+    background-color: var(--text-primary);
+}
+.fale-connosco div{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--text-menu);
+    margin-bottom: 40px;
+    width: 100%;
+}
+.fale-connosco .con .btn{
+    color: var(--text-menu);
+    width: 50%;
+    height: 10vh;
+    cursor: pointer;
+    background-color: var(--whatsapp1);
+    border-radius: 5px;
+    
+    border: none;
+    font-size: 18pt;
+    transition: background .3s ease-in-out;
+}
+.fale-connosco .con .btn:hover{
+    border-radius: 0px;
+    background-color: var(--whatsapp2);
+    outline: 2px solid var(--whatsapp1);
+}
+
+/*footer*/
+footer{
+    background-color: var(--primary);
+    color: var(--text-menu);
+    padding: 2rem 4rem;
+    display: flex;
+    flex-direction: column;
+}
+footer .top {
+    display: flex;
+    justify-content: space-evenly;
+}
+footer .top .empresa{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer .top .empresa div p{
+    width: 30vw;
+}
+footer .top .empresa .redes{
+    display: flex;
+    gap: 10px;
+}
+footer .top .empresa .redes .red img{
+    width: 30px;
+}
+footer .top .empresa .redes .red img:hover{
+    cursor: pointer;
+}
+footer .top .Links-uteis{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+footer .top .Links-uteis .link-footer ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer .top .Links-uteis .link-footer ul li:hover{
+    color: var(--laranja);
+    cursor: pointer;
+}
+footer .top .contato{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+footer .top .contato .contacto-footer ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer .top .contato .contacto-footer ul li{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color .3s ease-in-out;
+}
+
+footer .top .contato .contacto-footer ul li:hover{
+    color: var(--laranja);
+    cursor: pointer;
+}
+footer .top .contato .contacto-footer ul li img{
+    width: 25px;
+}
+footer .top .contato .contacto-footer ul li p{
+    font-size: 16px;
+}
+footer .linha{
+    width: 100%;
+    height: 3px;
+    background-color: var(--text-menu);
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+}
+footer .res{
+    text-align: center;
+}
+
+
+

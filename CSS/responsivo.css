@@ -1,0 +1,1149 @@
+@import url(./custom.css);
+
+/*xs*/
+@media only screen and (max-width: 475px) {
+    header .container{
+        padding: 20px 1.7rem;
+    }
+    header .container .navbar{
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+    header .container .navbar .menu-v{
+        display: flex;
+    }
+    header .container .navbar .menu-v img{
+        display: flex;
+        align-items: center;
+        width: 30px;
+        transition: all 1s ease-in-out;
+        cursor: pointer;
+    }
+    header .container .navbar h1{
+        font-weight: 700;
+        font-size: 18pt;
+    }
+    header .container .navbar .nav-menu ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 2rem;
+        position: fixed;
+        top: 0;
+        left: 30rem;
+        width: 100vw; 
+        height: 600px;
+        background-color: var(--text-primary);
+        z-index: 9999;
+        margin-top: 70px;
+        padding: 2.1rem 0px;
+        font-size: 1.2em;
+        font-weight: lighter;
+        transition: left .5s ease-in-out;
+    }
+
+    /*sider*/
+    .slider{
+        height: 20rem;
+        padding: 10px 20px ;
+        max-width: 100%;
+        position: static;
+    }
+    .slider h1{
+        position: relative;
+        text-align: center;
+        width: 100%;
+        word-spacing: 10px;
+        font-size: 30px;
+        top: 60px;
+        left: 0;
+    }
+    .slider p{
+        position: relative;
+        text-align: center;
+        width: 100%;
+        font-size: 20.5px;
+        top: 80px;
+        left: 0;
+    }
+
+     /*Main*/
+    main .Quem-somos{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    main .Quem-somos .sobre{
+        flex-direction: column;
+    }
+    main .Quem-somos .sobre .text-sobre{
+        width: 100%;
+        text-align: left;
+    }
+    main .Quem-somos .sobre .text-sobre h2{
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 20px;
+        width: 100%;
+    }
+    main .Quem-somos .sobre .text-sobre p{
+        margin-bottom: 10px;
+        display: none; 
+    }
+    main .Quem-somos .sobre .text-sobre p:nth-of-type(1)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(2)
+    {
+        display: block;
+    }
+    main .Quem-somos .sobre .ilustra{
+        width: 100%;
+        height: 30vh;
+        background-color: var(--text-primary);
+    }
+
+    /*Nosso qualidade*/
+    .nossa-qualidade{
+        padding: 30px 10px;
+        max-width: 100%;
+    }
+    .nossa-qualidade .nossa{
+        width: 100%;
+        text-align: center; 
+    }
+    .nossa-qualidade .nossa h1{
+        width: 100%;
+        font-size: 35px;   
+    }
+    .nossa-qualidade .nossa p{
+        margin-bottom: 2rem;
+    }
+    .nossa-qualidade .cards{
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    .nossa-qualidade .cards .card{
+        width: 100%;
+        border-radius: 10px;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;        
+    }
+    .nossa-qualidade .cards .card img{
+        display: none;
+    }
+    .nossa-qualidade .cards .card .texto{
+        width: 100%;
+        font-size: 16px;
+        text-align: center;
+        line-height: 120%;
+    }
+    .nossa-qualidade .cards .card:nth-of-type(3) .texto{
+        text-align: justify;
+    }
+
+    /*Servicos*/
+    .servico{
+        padding: 30px 10px;
+        max-width: 100%;
+    } 
+    .servico .conteudo{
+        gap: 10px;
+        margin-bottom: 2rem;
+        text-align: center;
+        width: 100%;
+    }
+    .servico .conteudo h1{
+        width: 100%;
+        font-size: 42px;
+    }
+    .servico .serv{
+        gap: 40px 20px;
+    }
+    .servico .serv .card{
+        gap: 10px;
+    }
+    .servico .serv .card .icon img{
+        width: 100%;
+    }
+    .servico .serv .card .texto p{
+        width: 100%;
+    }
+
+    /*Equipe*/
+    .equipe{
+        padding: 20px 10px;
+        max-width: 100%;
+    }
+    .equipe .equ{
+        width: 100%;
+        text-align: center;
+    }
+    .equipe .equ h1{
+        font-size: 30px;
+        width: 100%;
+    }
+    .equipe .equip{
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 40px;
+        width: 100%;
+    }
+    .equipe .equip .card{
+        width: 100%;
+    }
+    .equipe .equip .card .foto img{
+        width: 100%;
+        border-radius: 5px;
+    }
+    .equipe .equip .card .nome h1{
+        font-size: 20px;
+        width: 100%;
+        font-weight: bolder;
+    }
+    .equipe .equip .card .funcao{
+        width: 80%;
+    }
+    .equipe .equip .card .funcao p{
+        text-align: justify;
+        width: 100%;
+    }
+
+    /*Fale connosco*/
+    .fale-connosco {
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    .fale-connosco div{
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .fale-connosco .con{
+        width: 100%;
+    }
+    .fale-connosco .con .btn{
+        width: 100%;
+        height: 10vh;
+        border-radius: 5px;
+        font-size: 25px;
+        transition: background .5s ease-in-out;
+    }
+
+    /*footer*/
+    footer{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    footer .top {
+        justify-content: flex-start;
+        align-items: start;
+        flex-direction: column;
+        gap: 30px;
+    }
+    footer .top .empresa{
+        justify-content: flex-start;
+        align-items: start;
+        text-align: justify;
+    }
+    footer .top .empresa div p{
+        width: 100%;
+    }
+    footer .top .empresa .redes{
+        gap: 10px;
+    }
+    footer .top .empresa .redes .red img{
+        width: 30px;
+    }
+}
+
+/*sm*/
+@media only screen and (min-width: 475px) and (max-width: 640px) {
+    header .container{
+        padding: 1rem 2rem;
+    }
+    header .container .navbar{
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+    header .container .navbar .menu-v{
+        display: flex;
+    }
+    header .container .navbar .menu-v img{
+        display: flex;
+        align-items: center;
+        width: 30px;
+        transition: all 1s ease-in-out;
+    }
+    header .container .navbar h1{
+        font-weight: 700;
+        font-size: 18pt;
+    }
+    header .container .navbar .nav-menu ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        left: 100rem;
+        width: 100vw; 
+        height: 600px;
+        background-color: var(--text-primary);
+        z-index: 9999;
+        margin-top: 62px;
+        padding: 2.1rem 0px;
+        font-size: 1.5rem;
+        gap: 3.5rem;
+        font-weight: lighter;
+        transition: left .5s ease-in-out;
+    }
+
+    /*sider*/
+    .slider{
+        height: 20rem;
+        padding: 10px 20px ;
+        max-width: 100%;
+        position: static;
+    }
+    .slider h1{
+        position: relative;
+        text-align: center;
+        width: 100%;
+        word-spacing: 10px;
+        font-size: 40px;
+        top: 60px;
+        left: 0;
+    }
+    .slider p{
+        position: relative;
+        text-align: center;
+        width: 100%;
+        font-size: 24.5px;
+        top: 80px;
+        left: 0;
+    }
+
+    main .Quem-somos{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    main .Quem-somos .sobre{
+        flex-direction: column;
+    }
+    main .Quem-somos .sobre .text-sobre{
+        width: 100%;
+        text-align: left;
+    }
+    main .Quem-somos .sobre .text-sobre h2{
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 20px;
+        width: 100%;
+    }
+    main .Quem-somos .sobre .text-sobre p{
+        margin-bottom: 10px;
+        display: none; 
+    }
+    main .Quem-somos .sobre .text-sobre p:nth-of-type(1)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(2)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(3)
+    {
+        display: block;
+    }
+    main .Quem-somos .sobre .ilustra{
+        width: 100%;
+        height: 30vh;
+        background-color: var(--text-primary);
+    }
+
+    /*Nosso qualidade*/
+    .nossa-qualidade{
+        padding: 30px 10px;
+        max-width: 100%;
+    }
+    .nossa-qualidade .nossa{
+        width: 100%;
+        text-align: center; 
+    }
+    .nossa-qualidade .nossa h1{
+        width: 100%;
+        font-size: 35px;   
+    }
+    .nossa-qualidade .nossa p{
+        margin-bottom: 2rem;
+    }
+    .nossa-qualidade .cards{
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+    .nossa-qualidade .cards .card{
+        width: 100%;
+        height: 45vh;
+        border-radius: 10px;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;        
+    }
+    .nossa-qualidade .cards .card .texto{
+        width: 100%;
+        font-size: 16px;
+        text-align: center;
+    }
+    .nossa-qualidade .cards .card:nth-of-type(3) .texto{
+        text-align: justify;
+    }
+
+    /*Servicos*/
+    .servico{
+        padding: 30px 10px;
+        max-width: 100%;
+    } 
+    .servico .conteudo{
+        gap: 10px;
+        margin-bottom: 2rem;
+        text-align: center;
+        width: 100%;
+    }
+    .servico .conteudo h1{
+        width: 100%;
+        font-size: 42px;
+    }
+    .servico .serv{
+        gap: 40px 20px;
+    }
+    .servico .serv .card{
+        gap: 10px;
+    }
+    .servico .serv .card .icon img{
+        width: 100%;
+    }
+    .servico .serv .card .texto p{
+        width: 100%;
+    }
+
+    /*Equipe*/
+    .equipe{
+        padding: 20px 10px;
+        max-width: 100%;
+    }
+    .equipe .equ{
+        width: 100%;
+        text-align: center;
+    }
+    .equipe .equ h1{
+        font-size: 30px;
+        width: 100%;
+    }
+    .equipe .equip{
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 40px;
+        width: 100%;
+    }
+    .equipe .equip .card{
+        width: 100%;
+    }
+    .equipe .equip .card .foto img{
+        width: 100%;
+        border-radius: 5px;
+    }
+    .equipe .equip .card .nome h1{
+        font-size: 20px;
+        width: 100%;
+        font-weight: bolder;
+    }
+    .equipe .equip .card .funcao{
+        width: 80%;
+    }
+    .equipe .equip .card .funcao p{
+        text-align: justify;
+        width: 100%;
+    }
+
+    /*Fale connosco*/
+    .fale-connosco {
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    .fale-connosco div{
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .fale-connosco .con{
+        width: 100%;
+    }
+    .fale-connosco .con .btn{
+        width: 100%;
+        height: 10vh;
+        border-radius: 5px;
+        font-size: 25px;
+        transition: background .5s ease-in-out;
+    }
+
+    /*footer*/
+    footer{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    footer .top {
+        justify-content: flex-start;
+        align-items: start;
+        flex-direction: column;
+        gap: 30px;
+    }
+    footer .top .empresa{
+        justify-content: flex-start;
+        align-items: start;
+        text-align: justify;
+    }
+    footer .top .empresa div p{
+        width: 100%;
+    }
+    footer .top .empresa .redes{
+        gap: 10px;
+    }
+    footer .top .empresa .redes .red img{
+        width: 30px;
+    }
+}
+
+@media only screen and (min-width: 640px ) and (max-width: 768px)  {
+    header .container{
+        padding: 20px 10px;
+    }
+    header .container .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header .container .navbar .nav-menu ul{
+        gap: 20px;
+    }
+
+     /*sider*/
+     .slider{
+        height: 50vh;
+        padding: 10px 20px ;
+        max-width: 100%;
+        position: static;
+    }
+    .slider h1{
+        position: relative;
+        text-align: center;
+        width: 100%;
+        word-spacing: 10px;
+        font-size: 50px;
+        top: 20px;
+        left: 0;
+    }
+    .slider p{
+        position: relative;
+        text-align: center;
+        width: 100%;
+        font-size: 24.5px;
+        top: 20px;
+        left: 0;
+    }
+
+    main .Quem-somos{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    main .Quem-somos .sobre{
+        
+        gap: 2rem;
+        flex-direction: row;
+    }
+    main .Quem-somos .sobre .text-sobre{
+        width: 100%;
+        text-align: justify;
+    }
+    main .Quem-somos .sobre .text-sobre h2{
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 20px;
+        width: 100%;
+    }
+    main .Quem-somos .sobre .text-sobre p{
+        margin-bottom: 10px;
+        display: none; 
+    }
+    main .Quem-somos .sobre .text-sobre p:nth-of-type(1)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(2)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(3)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(4)
+    {
+        display: block;
+    }
+    main .Quem-somos .sobre .ilustra{
+        width: 100%;
+        height: 30vh;
+    }
+
+    /*Nosso qualidade*/
+    .nossa-qualidade{
+        padding: 30px 10px;
+        max-width: 100%;
+    }
+    .nossa-qualidade .nossa{
+        width: 100%;
+        text-align: center; 
+    }
+    .nossa-qualidade .nossa h1{
+        width: 100%;
+        font-size: 35px;   
+    }
+    .nossa-qualidade .nossa p{
+        margin-bottom: 2rem;
+    }
+    .nossa-qualidade .cards{
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+    }
+    .nossa-qualidade .cards .card{
+        width: 40vw;
+        height: 60vh;
+        border-radius: 10px;
+        padding: 10px 20px;
+        justify-content: center;
+        align-items: center;        
+    }
+    .nossa-qualidade .cards .card .texto{
+        width: 100%;
+        font-size: 16px;
+        text-align: center;
+    }
+    .nossa-qualidade .cards .card:nth-of-type(3) .texto{
+        text-align: justify;
+    }
+
+    /*Servicos*/
+    .servico{
+        padding: 30px 10px;
+        max-width: 100%;
+    } 
+    .servico .conteudo{
+        gap: 10px;
+        margin-bottom: 2rem;
+        text-align: center;
+        width: 100%;
+    }
+    .servico .conteudo h1{
+        width: 100%;
+        font-size: 42px;
+    }
+    .servico .serv{
+        gap: 40px 20px;
+    }
+    .servico .serv .card{
+        width: 40vh;
+        gap: 10px;
+    }
+    .servico .serv .card .icon img{
+        width: 100%;
+    }
+    .servico .serv .card .texto p{
+        width: 100%;
+    }
+    .servico .serv .card .data p{
+        float: left;
+    }
+
+    /*Equipe*/
+    .equipe{
+        padding: 20px 10px;
+        max-width: 100%;
+    }
+    .equipe .equ{
+        width: 100%;
+        text-align: center;
+    }
+    .equipe .equ h1{
+        font-size: 30px;
+        width: 100%;
+    }
+    .equipe .equip{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 40px;
+        width: 100%;
+    }
+    .equipe .equip .card{
+        width: 40vh;
+
+    }
+    .equipe .equip .card .foto img{
+        width: 100%;
+        border-radius: 5px;
+    }
+    .equipe .equip .card .nome h1{
+        font-size: 20px;
+        width: 100%;
+        font-weight: bolder;
+    }
+    .equipe .equip .card .funcao{
+        width: 80%;
+    }
+    .equipe .equip .card .funcao p{
+        text-align: justify;
+        width: 100%;
+    }
+
+    /*Fale connosco*/
+    .fale-connosco {
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    .fale-connosco div{
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .fale-connosco .con{
+        width: 100%;
+    }
+    .fale-connosco .con .btn{
+        width: 100%;
+        height: 10vh;
+        border-radius: 5px;
+        font-size: 25px;
+        transition: background .5s ease-in-out;
+    }
+
+    /*footer*/
+    footer{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    footer .top {
+        justify-content: space-between;
+        align-items: start;
+        flex-direction: row;
+        gap: 30px;
+    }
+    footer .top .empresa{
+        justify-content: flex-start;
+        align-items: start;
+        text-align: justify;
+    }
+    footer .top .empresa div p{
+        width: 18em;
+    }
+    footer .top .empresa .redes{
+        gap: 10px;
+    }
+    footer .top .empresa .redes .red img{
+        width: 30px;
+    }
+}
+
+@media only screen and (min-width: 768px ) and (max-width: 1024px)  {
+    header .container{
+        padding: 1rem .5rem;
+    }
+
+     /*sider*/
+     .slider{
+        height: 70vh;
+     }
+    .slider h1{
+        position: relative;
+        width: 100%;
+        word-spacing: 10px;
+        font-size: 50px;
+        top: 20%;
+        left: 10%;
+    }
+    .slider p{
+        position: relative;
+        width: 100%;
+        font-size: 24.5px;
+        top: 25%;
+        left: 10%;
+    }
+
+    main .Quem-somos{
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    main .Quem-somos .sobre{
+        gap: 2rem;
+        flex-direction: row;
+    }
+    main .Quem-somos .sobre .text-sobre{
+        width: 100%;
+        text-align: justify;
+    }
+    main .Quem-somos .sobre .text-sobre h2{
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 20px;
+        width: 100%;
+    }
+    main .Quem-somos .sobre .text-sobre p{
+        margin-bottom: 10px;
+        display: none; 
+    }
+    main .Quem-somos .sobre .text-sobre p:nth-of-type(1)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(2)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(3)
+    ,main .Quem-somos .sobre .text-sobre p:nth-of-type(4)
+    {
+        display: block;
+    }
+    main .Quem-somos .sobre .ilustra{
+        width: 100%;
+        height: 30vh;
+    }
+
+    /*Nosso qualidade*/
+    .nossa-qualidade{
+        padding: 30px 10px;
+        max-width: 100%;
+    }
+    .nossa-qualidade .nossa{
+        width: 100%;
+        text-align: center; 
+    }
+    .nossa-qualidade .nossa h1{
+        width: 100%;
+        font-size: 35px;   
+    }
+    .nossa-qualidade .nossa p{
+        margin-bottom: 2rem;
+    }
+    .nossa-qualidade .cards{
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+    }
+    .nossa-qualidade .cards .card{
+        width: 40vw;
+        height: 55vh;
+        border-radius: 10px;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;        
+    }
+    .nossa-qualidade .cards .card .texto{
+        width: 100%;
+        font-size: 16px;
+        text-align: center;
+    }
+    .nossa-qualidade .cards .card:nth-of-type(3) .texto{
+        text-align: justify;
+    }
+
+    /*Servicos*/
+    .servico{
+        padding: 30px 10px;
+        max-width: 100%;
+    } 
+    .servico .conteudo{
+        gap: 10px;
+        margin-bottom: 2rem;
+        text-align: center;
+        width: 100%;
+    }
+    .servico .conteudo h1{
+        width: 100%;
+        font-size: 42px;
+    }
+    .servico .serv{
+        gap: 40px 20px;
+    }
+    .servico .serv .card{
+        width: 30vw;
+        gap: 10px;
+    }
+    .servico .serv .card .icon img{
+        width: 100%;
+    }
+    .servico .serv .card .texto p{
+        width: 100%;
+    }
+    .servico .serv .card .data p{
+        float: left;
+    }
+
+    /*Equipe*/
+    .equipe{
+        padding: 20px 10px;
+        max-width: 100%;
+    }
+    .equipe .equ{
+        width: 100%;
+        text-align: center;
+    }
+    .equipe .equ h1{
+        font-size: 30px;
+        width: 100%;
+    }
+    .equipe .equip{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 40px;
+        width: 100%;
+    }
+    .equipe .equip .card{
+        width: 30vw;
+    }
+    .equipe .equip .card .foto img{
+        width: 100%;
+        border-radius: 5px;
+    }
+    .equipe .equip .card .nome h1{
+        font-size: 20px;
+        width: 100%;
+        font-weight: bolder;
+    }
+    .equipe .equip .card .funcao{
+        width: 80%;
+    }
+    .equipe .equip .card .funcao p{
+        text-align: justify;
+        width: 100%;
+    }
+
+    /*Fale connosco*/
+    .fale-connosco {
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    .fale-connosco div{
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .fale-connosco .con{
+        width: 50%;
+    }
+    .fale-connosco .con .btn{
+        width: 100%;
+        height: 10vh;
+        border-radius: 5px;
+        font-size: 25px;
+        transition: background .5s ease-in-out;
+    }
+
+    /*footer*/
+    footer{
+        padding: 1rem 4rem;
+        max-width: 100%;
+    }
+    footer .top {
+        justify-content: space-between;
+        align-items: start;
+        flex-direction: row;
+        gap: 30px;
+    }
+    footer .top .empresa{
+        justify-content: flex-start;
+        align-items: start;
+        text-align: justify;
+    }
+    footer .top .empresa div p{
+        width: 18em;
+    }
+    footer .top .empresa .redes{
+        gap: 10px;
+    }
+    footer .top .empresa .redes .red img{
+        width: 30px;
+    }
+}
+
+@media only screen and (min-width: 1024px ) and (max-width: 1280px)  {
+    .slider h1{
+        position: relative;
+        width: 100%;
+        word-spacing: 10px;
+        font-size: 50px;
+        top: 30%;
+        left: 3rem;
+    }
+    .slider p{
+        position: relative;
+        width: 100%;
+        font-size: 24.5px;
+        top: 32%;
+        left: 3rem;
+    }
+
+    main .Quem-somos .sobre .text-sobre{
+        text-align: left;
+    }
+    main .Quem-somos .sobre .text-sobre p{
+        text-align: justify;
+    }
+
+    /*Nosso qualidade*/
+    .nossa-qualidade{
+        padding: 30px 10px;
+        max-width: 100%;
+    }
+    .nossa-qualidade .nossa{
+        width: 100%;
+        text-align: center; 
+    }
+    .nossa-qualidade .nossa h1{
+        width: 100%;
+        font-size: 35px;   
+    }
+    .nossa-qualidade .nossa p{
+        margin-bottom: 2rem;
+    }
+    .nossa-qualidade .cards{
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+    }
+    .nossa-qualidade .cards .card{
+        width: 30vw;
+        height: 60vh;
+        border-radius: 10px;
+        padding: 5px 10px;
+        justify-content: flex-start;
+        align-items: center;  
+        gap: 10px;      
+    }
+    .nossa-qualidade .cards .card .texto{
+        width: 100%;
+        font-size: 16px;
+        text-align: center;
+    }
+    .nossa-qualidade .cards .card:nth-of-type(3) .texto{
+        text-align: justify;
+    }
+
+    /*Servicos*/
+    .servico{
+        padding: 30px 10px;
+        max-width: 100%;
+    } 
+    .servico .conteudo{
+        gap: 10px;
+        margin-bottom: 2rem;
+        text-align: center;
+        width: 100%;
+    }
+    .servico .conteudo h1{
+        width: 100%;
+        font-size: 42px;
+    }
+    .servico .serv{
+        gap: 40px 20px;
+    }
+    .servico .serv .card{
+        width: 30vw;
+        gap: 10px;
+    }
+    .servico .serv .card .icon img{
+        width: 100%;
+    }
+    .servico .serv .card .texto p{
+        width: 100%;
+    }
+    .servico .serv .card .data p{
+        float: left;
+    }
+
+    /*Equipe*/
+    .equipe{
+        padding: 20px 10px;
+        max-width: 100%;
+    }
+    .equipe .equ{
+        width: 100%;
+        text-align: center;
+    }
+    .equipe .equ h1{
+        font-size: 30px;
+        width: 100%;
+    }
+    .equipe .equip{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 40px;
+        width: 100%;
+    }
+    .equipe .equip .card{
+        width: 30vw;
+    }
+    .equipe .equip .card .foto img{
+        width: 100%;
+        border-radius: 5px;
+    }
+    .equipe .equip .card .nome h1{
+        font-size: 20px;
+        width: 100%;
+        font-weight: bolder;
+    }
+    .equipe .equip .card .funcao{
+        width: 80%;
+    }
+    .equipe .equip .card .funcao p{
+        text-align: justify;
+        width: 100%;
+    }
+
+    /*Fale connosco*/
+    .fale-connosco {
+        padding: 30px 20px;
+        max-width: 100%;
+    }
+    .fale-connosco div{
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .fale-connosco .con{
+        width: 50%;
+    }
+    .fale-connosco .con .btn{
+        width: 100%;
+        height: 10vh;
+        border-radius: 5px;
+        font-size: 25px;
+        transition: background .5s ease-in-out;
+    }
+
+    /*footer*/
+    footer{
+        padding: 1rem 4rem;
+        max-width: 100%;
+    }
+    footer .top {
+        justify-content: space-between;
+        align-items: start;
+        flex-direction: row;
+        gap: 30px;
+    }
+    footer .top .empresa{
+        justify-content: flex-start;
+        align-items: start;
+        text-align: justify;
+    }
+    footer .top .empresa div p{
+        width: 18em;
+    }
+    footer .top .empresa .redes{
+        gap: 10px;
+    }
+    footer .top .empresa .redes .red img{
+        width: 30px;
+    }
+}

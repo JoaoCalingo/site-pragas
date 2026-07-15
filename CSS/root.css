@@ -1,0 +1,22 @@
+
+:root{
+    --primary: #021E4E;
+    --secundary: #0187EA;
+    --secundary2: #0e5e97d8;
+    --text-menu: #FFFFFF;
+    --text-primary: #1F1F1F;
+    --nossa: #01123E;
+    --data : #949494;
+    --whatsapp1: #15C254;
+    --whatsapp2: #075E54;
+
+    --laranja: #f38200;
+
+    --font-1: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    --shadow: 0 1px 3px 0 rgba(121, 121, 121, 0.705), 0 1px 2px -1px rgba(173, 173, 173, 0.842);
+    --shadow-1: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+html{
+    scroll-behavior: smooth;
+}
